@@ -1,0 +1,21 @@
+network,baseline,minutes,diff,CI_low,CI_high,better_for,p,p_holm
+LSTM,Persistence,30,-3.31,-3.74,-2.89,94 of 100,0.0,0.0
+LSTM,Persistence,60,-3.65,-4.28,-3.03,88 of 100,0.0,0.0
+LSTM,Linear trend,30,-5.21,-5.62,-4.81,100 of 100,0.0,0.0
+LSTM,Linear trend,60,-13.52,-14.54,-12.52,100 of 100,0.0,0.0
+LSTM,AR(12),30,-0.34,-0.42,-0.25,76 of 100,0.0,0.0
+LSTM,AR(12),60,-0.77,-0.98,-0.56,74 of 100,0.0,0.0
+LSTM,Ridge,30,-0.32,-0.41,-0.24,75 of 100,0.0,0.0
+LSTM,Ridge,60,-0.71,-0.91,-0.5,73 of 100,0.0,0.0
+LSTM,Gradient boosting,30,-0.43,-0.53,-0.34,82 of 100,0.0,0.0
+LSTM,Gradient boosting,60,-0.42,-0.54,-0.31,78 of 100,0.0,0.0
+TCN,Persistence,30,-3.34,-3.73,-2.9,93 of 100,0.0,0.0
+TCN,Persistence,60,-3.69,-4.3,-3.1,89 of 100,0.0,0.0
+TCN,Linear trend,30,-5.24,-5.66,-4.84,100 of 100,0.0,0.0
+TCN,Linear trend,60,-13.56,-14.58,-12.56,100 of 100,0.0,0.0
+TCN,AR(12),30,-0.36,-0.45,-0.27,76 of 100,0.0,0.0
+TCN,AR(12),60,-0.81,-1.02,-0.59,76 of 100,0.0,0.0
+TCN,Ridge,30,-0.35,-0.44,-0.25,76 of 100,0.0,0.0
+TCN,Ridge,60,-0.75,-0.97,-0.54,76 of 100,0.0,0.0
+TCN,Gradient boosting,30,-0.46,-0.54,-0.38,92 of 100,0.0,0.0
+TCN,Gradient boosting,60,-0.46,-0.58,-0.35,82 of 100,0.0,0.0

@@ -5,25 +5,35 @@ Author: Bermet Temirbaeva
 Supervisor: Azhar Kazakbaeva
 
 ## Goal
-Forecast glucose 30 and 60 minutes ahead from CGM data.
+Forecast glucose 30 and 60 minutes ahead from CGM data in people with
+type 1 and type 2 diabetes.
 
 ## Research questions
-- RQ1: How much do LSTM and TCN reduce RMSE and MAE compared with
-  persistence, ridge regression and gradient boosting?
-- RQ2: How well does a model trained on type 1 diabetes data transfer
-  to Asian patients with type 2 diabetes, and does fine-tuning help?
-- RQ3: How reliably and how early is hypoglycemia detected, and what
-  share of forecasts falls in Clarke and Parkes zones A and B?
+- RQ1: How much do deep learning models (LSTM and TCN) improve over
+  statistical and classical machine-learning baselines?
+- RQ2: Do insulin, carbohydrate, activity and time-of-day inputs improve
+  the prediction compared with CGM-only input?
+- RQ3: How well do the models generalize to unseen patients, and does
+  fine-tuning on a small amount of their data help?
 
 ## Structure
 - data/ – datasets (not uploaded)
-- notebooks/ – data exploration and experiments
-- src/ – preprocessing, models, metrics
-- app/ – prototype
-- docs/ – diagrams and report materials
+- src/data.py – loading, cleaning, 15-minute grid, splitting by time
+- src/models.py – baselines, LSTM, TCN
+- notebooks/01–03 – data exploration and sensor check
+- notebooks/04_rq1_compare.py – experiment for RQ1
+- docs/ – tables, figures, AI usage log
+
+## How to run
+1. `py -m pip install -r requirements.txt`
+2. Put T1D-UOM into `data/t1d_uom/Glucose Data` and ShanghaiT2DM into
+   `data/shanghai/Shanghai_T2DM`
+3. `py notebooks/04_rq1_compare.py t1d`
+4. `py notebooks/04_rq1_compare.py t2d`
 
 ## Data
-T1D-UOM, ShanghaiT2DM. OhioT1DM: access requested.
+- T1D-UOM (type 1): https://zenodo.org/records/15806142
+- ShanghaiT2DM (type 2): https://doi.org/10.6084/m9.figshare.c.6310860
 
 ## Status
 Work in progress. Research prototype, not a medical device.
